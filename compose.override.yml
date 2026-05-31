@@ -2,7 +2,7 @@ services:
 
   # Traefik proxy to route local traffic
   proxy:
-    image: traefik:3.6
+    image: traefik:v3.7
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     ports:
